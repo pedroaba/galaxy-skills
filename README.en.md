@@ -12,19 +12,23 @@ Galaxy Skills is my personal repository of skills for development and automation
 
 ## Installation
 
-To install the `release` skill in Codex:
+Install this repository's skills using the [skills.sh](https://skills.sh/) CLI:
 
 ```sh
-git clone https://github.com/pedroaba/galaxy-skills.git
-mkdir -p "$HOME/.codex/skills"
-cp -R galaxy-skills/skills/release "$HOME/.codex/skills/"
+npx skills add pedroaba/galaxy-skills
 ```
 
-Restart Codex if the skill does not appear. Open a conversation for the target project and invoke `$release`, for example:
+To install only the `release` skill globally in Codex, across all projects:
+
+```sh
+npx skills add pedroaba/galaxy-skills --skill release --agent codex --global
+```
+
+Open a conversation for the target project and invoke `$release`, for example:
 
 > $release Publish the next version of this project and monitor builds until completion.
 
-Each directory in `skills/` contains a `SKILL.md` file and optional supporting references. To install additional skills, copy their respective directories into `~/.codex/skills/`.
+Each directory in `skills/` contains a `SKILL.md` file and optional supporting references. The CLI automatically discovers available skills.
 
 ## Structure
 
